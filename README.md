@@ -15,7 +15,7 @@ Orbwalker, TobyEvade™, prediction and utility.
 - **Coming from v2.x:** delete every old `.core` first (`farming_orbwalker.core`, `target_selector.core`, `evade.core`, `prediction.core`, `utility.core`, and old unprefixed champion files). Target selection lives inside `johncore_core.core`. Your menu settings reset once.
 - **Coming from v3.x:** replace every JohnCore file; don't mix versions.
 - **In LoLcore settings:**
-  - Built-in **Evade OFF**. JohnCore walks you out (`Evade | Lua evade walking`).
+  - Built-in LolCore features ** OFF**. JohnCore walks you out (`Evade | Lua evade walking`).
   - In **`johncore_core`**, tick **`Use API for onCombo`**, **`Use API for onOrbwalk`** and **`Use API for onCustomLasthit`** (or disable LoLcore's orbwalker). One driver, no fighting over your mouse.
 - **In League settings: "Target Champions Only as toggle" OFF.** New in v3.4.1: JohnCore holds League's Target Champions Only key (`` ` ``, above Tab) for its own moves and champion clicks, so they never land on a minion under your cursor, and lets go of it for minion, ally and Smite clicks. In toggle mode every press flips it and it breaks. Don't want it? Untick `Input | Use Target Champions Only` in `johncore_core`. LoLcore's own Target Champions Only is switched off while JohnCore runs.
 
@@ -93,7 +93,7 @@ Orbwalker, TobyEvade™, prediction and utility.
 1. Download the archive and extract it.
 2. Delete any old `.core` files: v2.x (`farming_orbwalker.core`, `target_selector.core`, `evade.core`, `prediction.core`, `utility.core`, old unprefixed champion files) and older JohnCore versions.
 3. Copy the 4 core files and your champion file into your LoLcore scripts folder and load them.
-4. Built-in **Evade** off. In **`johncore_core`** tick **`Use API for onCombo`**, **`Use API for onOrbwalk`** and **`Use API for onCustomLasthit`**. In League, **"Target Champions Only as toggle" off**.
+4. Built-in LolCore **features** off. In **`johncore_core`** tick **`Use API for onCombo`**, **`Use API for onOrbwalk`** and **`Use API for onCustomLasthit`**. In League, **"Target Champions Only as toggle" off**.
 
 Then hold Space.
 
