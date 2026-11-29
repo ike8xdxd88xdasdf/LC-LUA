@@ -16,7 +16,6 @@ Orbwalker, TobyEvade™, prediction and utility.
 - **Coming from v3.x:** replace every JohnCore file; don't mix versions.
 - **In LoLcore settings:**
   - Built-in LolCore features ** OFF**.
-  - In **`johncore_core`**, tick **`Use API for onCombo`**, **`Use API for onOrbwalk`** and **`Use API for onCustomLasthit`** (or disable LoLcore's orbwalker). One driver, no fighting over your mouse.
 - **In League settings: "Target Champions Only as toggle" OFF.** New in v3.4.1: JohnCore holds League's Target Champions Only key (`` ` ``, above Tab) for its own moves and champion clicks, so they never land on a minion under your cursor, and lets go of it for minion, ally and Smite clicks. In toggle mode every press flips it and it breaks. Don't want it? Untick `Input | Use Target Champions Only` in `johncore_core`. LoLcore's own Target Champions Only is switched off while JohnCore runs.
 
 ---
