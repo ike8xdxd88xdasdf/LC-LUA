@@ -1,4 +1,4 @@
-# JohnCore v3.4.1
+# JohnCore v3.4.2
 
 Ashe · Blitzcrank · Caitlyn · Corki · Draven · Ezreal · Graves · Jinx · Kai'Sa · Kalista · Katarina · Kayle · Kindred · Kog'Maw · Lulu · Master Yi · Miss Fortune · Orianna · Samira · Senna · Sivir · Syndra · Tristana · Twisted Fate · Twitch · Varus (broken)· Viktor · Xerath · Yone · Yunara · Zeri · + JohnWalker (universal)
 
